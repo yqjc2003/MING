@@ -118,4 +118,6 @@ npm run deploy
 
 ## 许可
 
-本项目采用 Unlicense 释出至公有领域（见 `LICENSE`）。
+本项目自本次许可变更起，对版权所有者有权授权的原创内容采用 [MIT + NO CLAUDE License（MITNC-1.0）](LICENSE)（SPDX: `LicenseRef-MITNC-1.0`）。这是源代码可用（source-available）许可证，而非 OSI 认可的开源许可证。第三方代码、依赖、数据及其版权声明仍遵循各自许可，不受本次变更影响。
+
+先前已按 Unlicense 释放至公有领域的内容仍保持原有权利状态；新许可仅适用于此后新增、可授权的原创内容。 [历史许可文本](https://github.com/yqjc2003/MING/blob/1ae175f3ae2e7e0b039450137cd9aedd3da796cd/LICENSE)。

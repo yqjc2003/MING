@@ -1,6 +1,7 @@
 {
   "name": "ming-dynasty",
   "version": "1.0.0",
+  "license": "SEE LICENSE IN LICENSE",
   "private": true,
   "description": "大明 · 帝王世系与官职品级 — Cloudflare Worker 静态站点",
   "type": "module",
